@@ -10,7 +10,7 @@ They are rendered with the prepared fork:
 
 | | |
 | --- | --- |
-| Repository | <https://github.com/CripWal/termframe> |
+| Repository | <https://github.com/CripWal/termframe> (public fork of `pamburus/termframe`) |
 | Branch | `feat/cast-upstream` |
 | Commit | `7b0cc7d4aa33df4f1e5af71b2422f7b36b618a91` |
 | Version | `0.11.2-alpha.2` |
@@ -19,7 +19,7 @@ They are rendered with the prepared fork:
 Install the pinned renderer:
 
 ```sh
-CARGO_NET_GIT_FETCH_WITH_CLI=true cargo install --locked \
+cargo install --locked \
   --git https://github.com/CripWal/termframe \
   --rev 7b0cc7d4aa33df4f1e5af71b2422f7b36b618a91 \
   termframe
@@ -34,11 +34,8 @@ git checkout 7b0cc7d4aa33df4f1e5af71b2422f7b36b618a91
 cargo install --locked --path .
 ```
 
-**Access:** the renderer repository is currently private and is not part of the
-public ComicMeta repository. Installing it requires access to
-`CripWal/termframe`. The published SVGs and the recordings in this directory are
-public; only regeneration requires the renderer. Rendering is deterministic for
-a given renderer, recording and option set.
+The renderer, recordings and published SVGs are public. Rendering is
+deterministic for a given renderer, recording and option set.
 
 ## Recordings
 
