@@ -29,3 +29,10 @@ Open each in its own tab to watch it move:
 
 <img src="https://raw.githubusercontent.com/CripWal/comicmeta/main/docs/showcase/settings.svg" alt="Settings panel" width="680">
 
+## Regenerating these animations
+
+The renderer, recordings, pinned commit, options and validation steps are
+documented in [`docs/showcase/README.md`](../showcase/README.md). The workflow
+does not depend on a local desktop directory or a manually installed binary.
+
+

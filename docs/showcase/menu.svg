@@ -1,23 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1055.2" height="725.6" viewBox="0 0 1055.2 725.6">
+<svg xmlns="http://www.w3.org/2000/svg" width="1055.2" height="725.6" viewBox="0 0 1055.2 725.6">
 <style>
-@keyframes f0 { 0%,45.253979816000935% { opacity: 1 } 45.25497981600093%,100% { opacity: 0 } }
-@keyframes f1 { 0%,45.253979816000935% { opacity: 0 } 45.25497981600093%,63.55648131119243% { opacity: 1 } 63.557481311192426%,100% { opacity: 0 } }
-@keyframes f2 { 0%,63.55648131119243% { opacity: 0 } 63.557481311192426%,81.89840807359963% { opacity: 1 } 81.89940807359963%,100% { opacity: 0 } }
-@keyframes f3 { 0%,81.89840807359963% { opacity: 0 } 81.89840807359963%,100% { opacity: 1 } }
+.frame{opacity:0}
+@keyframes f0 { 0%,45.25398% { opacity: 1 } 45.25398%,100% { opacity: 0 } }
+@keyframes f1 { 0%,45.25398% { opacity: 0 } 45.25398%,63.556481% { opacity: 1 } 63.556481%,100% { opacity: 0 } }
+@keyframes f2 { 0%,63.556481% { opacity: 0 } 63.556481%,81.898408% { opacity: 1 } 81.898408%,100% { opacity: 0 } }
+@keyframes f3 { 0%,81.898408% { opacity: 0 } 81.898408%,100% { opacity: 1 } }
+@media (prefers-reduced-motion: reduce){.frame{animation:none !important}.frame:last-of-type{opacity:1}}
 </style>
-<g style="opacity:0;animation:f0 5.524376s steps(1,end) infinite">
+<g class="frame" style="animation:f0 5.524376s steps(1,end) infinite">
 <svg height="725.6" width="1055.2" xmlns="http://www.w3.org/2000/svg">
 <g transform="translate(32,16)">
-<filter filterUnits="userSpaceOnUse" height="733.6" id="shadow" width="1063.2" x="-32" y="-24">
+<filter filterUnits="userSpaceOnUse" height="733.6" id="f0-shadow" width="1063.2" x="-32" y="-24">
 <feGaussianBlur stdDeviation="12"/>
 </filter>
-<rect fill="#000000c0" filter="url(#shadow)" height="661.6" rx="10" ry="10" width="991.2" x="4" y="12"/>
+<rect fill="#000000c0" filter="url(#f0-shadow)" height="661.6" rx="10" ry="10" width="991.2" x="4" y="12"/>
 <rect fill="#141b1e" height="661.6" rx="10" ry="10" width="991.2"/>
-<clipPath id="header">
+<clipPath id="f0-header">
 <rect height="28" width="991.2"/>
 </clipPath>
-<rect clip-path="url(#header)" fill="#eef0f1" height="56" rx="10" ry="10" width="991.2"/>
+<rect clip-path="url(#f0-header)" fill="#eef0f1" height="56" rx="10" ry="10" width="991.2"/>
 <line stroke="#80808080" stroke-width="0.5" x1="0" x2="991.2" y1="28" y2="28"/><text dominant-baseline="central" fill="#474747" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" x="495.6" y="14">comicmeta</text>
 <g>
 <circle cx="14" cy="14" fill="#ff5f56" r="6" stroke="#d85a51" stroke-width="0.5"/>
@@ -29,18 +31,24 @@
 <g>
 <svg height="619.2" viewBox="0 0 81 51.6" width="972">
 <g stroke-width="0.025"/>
+<g stroke-width="0.025">
+<path d="M32.7,0 H33.6 V0.6 H32.7 Z M41.4,0 H41.7 V0.6 H42 V1.2 H41.4 Z M42.3,0.6 H42.6 V0 H42.9 V1.2 H42.3 Z M45.3,0 H45.6 V1.2 H45.3 Z M32.4,0.6 H32.7 V1.2 H32.4 Z M33.6,0.6 H33.9 V1.2 H33.6 Z M38.7,0.6 H39 V1.2 H38.7 Z" fill="#66c6de" stroke="#66c6de"/>
+<path d="M32.4,1.2 H32.7 V2.4 H32.4 Z M34.5,1.2 H35.4 V1.8 H34.5 Z M36,1.2 H36.9 V1.8 H36.3 V2.4 H36 Z M37.2,1.2 H37.8 V1.8 H37.2 Z M39.9,1.2 H40.8 V1.8 H39.9 Z M41.4,1.2 H41.7 V2.4 H41.4 Z M42,1.2 H42.3 V1.8 H42 Z M42.6,1.2 H42.9 V2.4 H42.6 Z M43.5,1.2 H44.4 V1.8 H43.5 Z M45,1.2 H46.2 V1.8 H45.6 V2.4 H45.3 V1.8 H45 Z M47.1,1.2 H48 V1.8 H47.1 Z M34.2,1.8 H34.5 V2.4 H34.2 Z M35.4,1.8 H35.7 V2.4 H35.4 Z M36.9,1.8 H37.2 V2.4 H36.9 Z M37.8,1.8 H38.1 V2.4 H37.8 Z M38.4,1.8 H39 V2.4 H38.4 Z M39.6,1.8 H39.9 V2.4 H39.6 Z M40.8,1.8 H41.1 V2.4 H40.8 Z M43.2,1.8 H43.5 V2.4 H43.2 Z M44.4,1.8 H44.7 V2.4 H44.4 Z M48,1.8 H48.3 V2.4 H48 Z" fill="#44b9d7" stroke="#44b9d7"/>
+<path d="M32.4,2.4 H32.7 V3.6 H32.4 Z M34.2,2.4 H34.5 V3.6 H34.2 Z M35.4,2.4 H35.7 V3.6 H35.4 Z M36,2.4 H36.3 V3.6 H36 Z M36.9,2.4 H37.2 V3.6 H36.9 Z M37.8,2.4 H38.1 V3.6 H37.8 Z M38.7,2.4 H39 V3.6 H38.7 Z M39.6,2.4 H39.9 V3.6 H39.6 Z M41.4,2.4 H41.7 V3.6 H41.4 Z M42.6,2.4 H42.9 V3.6 H42.6 Z M43.2,2.4 H44.4 V3 H43.5 V3.6 H43.2 Z M45.3,2.4 H45.6 V3.6 H45.3 Z M47.1,2.4 H48.3 V3.6 H48 V3 H47.1 Z M33.6,3 H33.9 V3.6 H33.6 Z M40.8,3 H41.1 V3.6 H40.8 Z M46.2,3 H46.5 V3.6 H46.2 Z M46.8,3 H47.1 V3.6 H46.8 Z" fill="#22adcf" stroke="#22adcf"/>
+<path d="M32.7,3.6 H33.6 V4.2 H32.7 Z M34.5,3.6 H35.4 V4.2 H34.5 Z M36,3.6 H36.3 V4.2 H36 Z M36.9,3.6 H37.2 V4.2 H36.9 Z M37.8,3.6 H38.1 V4.2 H37.8 Z M38.4,3.6 H39.3 V4.2 H38.4 Z M39.9,3.6 H40.8 V4.2 H39.9 Z M41.4,3.6 H41.7 V4.2 H41.4 Z M42.6,3.6 H42.9 V4.2 H42.6 Z M43.5,3.6 H44.7 V4.2 H43.5 Z M45.6,3.6 H46.2 V4.2 H45.6 Z M47.1,3.6 H48.3 V4.2 H47.1 Z" fill="#00a0c8" stroke="#00a0c8"/>
+</g>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="0">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#66c6de">▞▀▖</tspan><tspan>       </tspan><tspan fill="#66c6de">▗</tspan><tspan>    </tspan><tspan fill="#66c6de">▙▗▌</tspan><tspan>   </tspan><tspan fill="#66c6de">▐</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="14.4">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#44b9d7">▌</tspan><tspan>  </tspan><tspan fill="#44b9d7">▞▀▖▛▚▀▖▄</tspan><tspan> </tspan><tspan fill="#44b9d7">▞▀▖▌▘▌▞▀▖▜▀</tspan><tspan> </tspan><tspan fill="#44b9d7">▝▀▖</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="28.8">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#22adcf">▌</tspan><tspan> </tspan><tspan fill="#22adcf">▖▌</tspan><tspan> </tspan><tspan fill="#22adcf">▌▌▐</tspan><tspan> </tspan><tspan fill="#22adcf">▌▐</tspan><tspan> </tspan><tspan fill="#22adcf">▌</tspan><tspan> </tspan><tspan fill="#22adcf">▖▌</tspan><tspan> </tspan><tspan fill="#22adcf">▌▛▀</tspan><tspan> </tspan><tspan fill="#22adcf">▐</tspan><tspan> </tspan><tspan fill="#22adcf">▖▞▀▌</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="43.2">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#00a0c8">▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▝</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▀▘▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▘</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▝▀▘</tspan><tspan> </tspan><tspan fill="#00a0c8">▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▝▀▘</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="72">
 <text xml:space="preserve" y="0.96em"><tspan>                                           </tspan><tspan fill="#6cbfbf">comicmeta </tspan><tspan fill="#6cbfbf">— </tspan><tspan fill="#6cbfbf">review-then-write </tspan><tspan fill="#6cbfbf">ComicVine </tspan><tspan fill="#6cbfbf">metadata</tspan></text>
@@ -133,18 +141,18 @@
 </style>
 </svg>
 </g>
-<g style="opacity:0;animation:f1 5.524376s steps(1,end) infinite">
+<g class="frame" style="animation:f1 5.524376s steps(1,end) infinite">
 <svg height="725.6" width="1055.2" xmlns="http://www.w3.org/2000/svg">
 <g transform="translate(32,16)">
-<filter filterUnits="userSpaceOnUse" height="733.6" id="shadow" width="1063.2" x="-32" y="-24">
+<filter filterUnits="userSpaceOnUse" height="733.6" id="f1-shadow" width="1063.2" x="-32" y="-24">
 <feGaussianBlur stdDeviation="12"/>
 </filter>
-<rect fill="#000000c0" filter="url(#shadow)" height="661.6" rx="10" ry="10" width="991.2" x="4" y="12"/>
+<rect fill="#000000c0" filter="url(#f1-shadow)" height="661.6" rx="10" ry="10" width="991.2" x="4" y="12"/>
 <rect fill="#141b1e" height="661.6" rx="10" ry="10" width="991.2"/>
-<clipPath id="header">
+<clipPath id="f1-header">
 <rect height="28" width="991.2"/>
 </clipPath>
-<rect clip-path="url(#header)" fill="#eef0f1" height="56" rx="10" ry="10" width="991.2"/>
+<rect clip-path="url(#f1-header)" fill="#eef0f1" height="56" rx="10" ry="10" width="991.2"/>
 <line stroke="#80808080" stroke-width="0.5" x1="0" x2="991.2" y1="28" y2="28"/><text dominant-baseline="central" fill="#474747" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" x="495.6" y="14">comicmeta</text>
 <g>
 <circle cx="14" cy="14" fill="#ff5f56" r="6" stroke="#d85a51" stroke-width="0.5"/>
@@ -156,18 +164,24 @@
 <g>
 <svg height="619.2" viewBox="0 0 81 51.6" width="972">
 <g stroke-width="0.025"/>
+<g stroke-width="0.025">
+<path d="M32.7,0 H33.6 V0.6 H32.7 Z M41.4,0 H41.7 V0.6 H42 V1.2 H41.4 Z M42.3,0.6 H42.6 V0 H42.9 V1.2 H42.3 Z M45.3,0 H45.6 V1.2 H45.3 Z M32.4,0.6 H32.7 V1.2 H32.4 Z M33.6,0.6 H33.9 V1.2 H33.6 Z M38.7,0.6 H39 V1.2 H38.7 Z" fill="#66c6de" stroke="#66c6de"/>
+<path d="M32.4,1.2 H32.7 V2.4 H32.4 Z M34.5,1.2 H35.4 V1.8 H34.5 Z M36,1.2 H36.9 V1.8 H36.3 V2.4 H36 Z M37.2,1.2 H37.8 V1.8 H37.2 Z M39.9,1.2 H40.8 V1.8 H39.9 Z M41.4,1.2 H41.7 V2.4 H41.4 Z M42,1.2 H42.3 V1.8 H42 Z M42.6,1.2 H42.9 V2.4 H42.6 Z M43.5,1.2 H44.4 V1.8 H43.5 Z M45,1.2 H46.2 V1.8 H45.6 V2.4 H45.3 V1.8 H45 Z M47.1,1.2 H48 V1.8 H47.1 Z M34.2,1.8 H34.5 V2.4 H34.2 Z M35.4,1.8 H35.7 V2.4 H35.4 Z M36.9,1.8 H37.2 V2.4 H36.9 Z M37.8,1.8 H38.1 V2.4 H37.8 Z M38.4,1.8 H39 V2.4 H38.4 Z M39.6,1.8 H39.9 V2.4 H39.6 Z M40.8,1.8 H41.1 V2.4 H40.8 Z M43.2,1.8 H43.5 V2.4 H43.2 Z M44.4,1.8 H44.7 V2.4 H44.4 Z M48,1.8 H48.3 V2.4 H48 Z" fill="#44b9d7" stroke="#44b9d7"/>
+<path d="M32.4,2.4 H32.7 V3.6 H32.4 Z M34.2,2.4 H34.5 V3.6 H34.2 Z M35.4,2.4 H35.7 V3.6 H35.4 Z M36,2.4 H36.3 V3.6 H36 Z M36.9,2.4 H37.2 V3.6 H36.9 Z M37.8,2.4 H38.1 V3.6 H37.8 Z M38.7,2.4 H39 V3.6 H38.7 Z M39.6,2.4 H39.9 V3.6 H39.6 Z M41.4,2.4 H41.7 V3.6 H41.4 Z M42.6,2.4 H42.9 V3.6 H42.6 Z M43.2,2.4 H44.4 V3 H43.5 V3.6 H43.2 Z M45.3,2.4 H45.6 V3.6 H45.3 Z M47.1,2.4 H48.3 V3.6 H48 V3 H47.1 Z M33.6,3 H33.9 V3.6 H33.6 Z M40.8,3 H41.1 V3.6 H40.8 Z M46.2,3 H46.5 V3.6 H46.2 Z M46.8,3 H47.1 V3.6 H46.8 Z" fill="#22adcf" stroke="#22adcf"/>
+<path d="M32.7,3.6 H33.6 V4.2 H32.7 Z M34.5,3.6 H35.4 V4.2 H34.5 Z M36,3.6 H36.3 V4.2 H36 Z M36.9,3.6 H37.2 V4.2 H36.9 Z M37.8,3.6 H38.1 V4.2 H37.8 Z M38.4,3.6 H39.3 V4.2 H38.4 Z M39.9,3.6 H40.8 V4.2 H39.9 Z M41.4,3.6 H41.7 V4.2 H41.4 Z M42.6,3.6 H42.9 V4.2 H42.6 Z M43.5,3.6 H44.7 V4.2 H43.5 Z M45.6,3.6 H46.2 V4.2 H45.6 Z M47.1,3.6 H48.3 V4.2 H47.1 Z" fill="#00a0c8" stroke="#00a0c8"/>
+</g>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="0">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#66c6de">▞▀▖</tspan><tspan>       </tspan><tspan fill="#66c6de">▗</tspan><tspan>    </tspan><tspan fill="#66c6de">▙▗▌</tspan><tspan>   </tspan><tspan fill="#66c6de">▐</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="14.4">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#44b9d7">▌</tspan><tspan>  </tspan><tspan fill="#44b9d7">▞▀▖▛▚▀▖▄</tspan><tspan> </tspan><tspan fill="#44b9d7">▞▀▖▌▘▌▞▀▖▜▀</tspan><tspan> </tspan><tspan fill="#44b9d7">▝▀▖</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="28.8">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#22adcf">▌</tspan><tspan> </tspan><tspan fill="#22adcf">▖▌</tspan><tspan> </tspan><tspan fill="#22adcf">▌▌▐</tspan><tspan> </tspan><tspan fill="#22adcf">▌▐</tspan><tspan> </tspan><tspan fill="#22adcf">▌</tspan><tspan> </tspan><tspan fill="#22adcf">▖▌</tspan><tspan> </tspan><tspan fill="#22adcf">▌▛▀</tspan><tspan> </tspan><tspan fill="#22adcf">▐</tspan><tspan> </tspan><tspan fill="#22adcf">▖▞▀▌</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="43.2">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#00a0c8">▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▝</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▀▘▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▘</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▝▀▘</tspan><tspan> </tspan><tspan fill="#00a0c8">▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▝▀▘</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="72">
 <text xml:space="preserve" y="0.96em"><tspan>                                           </tspan><tspan fill="#6cbfbf">comicmeta </tspan><tspan fill="#6cbfbf">— </tspan><tspan fill="#6cbfbf">review-then-write </tspan><tspan fill="#6cbfbf">ComicVine </tspan><tspan fill="#6cbfbf">metadata</tspan></text>
@@ -260,18 +274,18 @@
 </style>
 </svg>
 </g>
-<g style="opacity:0;animation:f2 5.524376s steps(1,end) infinite">
+<g class="frame" style="animation:f2 5.524376s steps(1,end) infinite">
 <svg height="725.6" width="1055.2" xmlns="http://www.w3.org/2000/svg">
 <g transform="translate(32,16)">
-<filter filterUnits="userSpaceOnUse" height="733.6" id="shadow" width="1063.2" x="-32" y="-24">
+<filter filterUnits="userSpaceOnUse" height="733.6" id="f2-shadow" width="1063.2" x="-32" y="-24">
 <feGaussianBlur stdDeviation="12"/>
 </filter>
-<rect fill="#000000c0" filter="url(#shadow)" height="661.6" rx="10" ry="10" width="991.2" x="4" y="12"/>
+<rect fill="#000000c0" filter="url(#f2-shadow)" height="661.6" rx="10" ry="10" width="991.2" x="4" y="12"/>
 <rect fill="#141b1e" height="661.6" rx="10" ry="10" width="991.2"/>
-<clipPath id="header">
+<clipPath id="f2-header">
 <rect height="28" width="991.2"/>
 </clipPath>
-<rect clip-path="url(#header)" fill="#eef0f1" height="56" rx="10" ry="10" width="991.2"/>
+<rect clip-path="url(#f2-header)" fill="#eef0f1" height="56" rx="10" ry="10" width="991.2"/>
 <line stroke="#80808080" stroke-width="0.5" x1="0" x2="991.2" y1="28" y2="28"/><text dominant-baseline="central" fill="#474747" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" x="495.6" y="14">comicmeta</text>
 <g>
 <circle cx="14" cy="14" fill="#ff5f56" r="6" stroke="#d85a51" stroke-width="0.5"/>
@@ -283,18 +297,24 @@
 <g>
 <svg height="619.2" viewBox="0 0 81 51.6" width="972">
 <g stroke-width="0.025"/>
+<g stroke-width="0.025">
+<path d="M32.7,0 H33.6 V0.6 H32.7 Z M41.4,0 H41.7 V0.6 H42 V1.2 H41.4 Z M42.3,0.6 H42.6 V0 H42.9 V1.2 H42.3 Z M45.3,0 H45.6 V1.2 H45.3 Z M32.4,0.6 H32.7 V1.2 H32.4 Z M33.6,0.6 H33.9 V1.2 H33.6 Z M38.7,0.6 H39 V1.2 H38.7 Z" fill="#66c6de" stroke="#66c6de"/>
+<path d="M32.4,1.2 H32.7 V2.4 H32.4 Z M34.5,1.2 H35.4 V1.8 H34.5 Z M36,1.2 H36.9 V1.8 H36.3 V2.4 H36 Z M37.2,1.2 H37.8 V1.8 H37.2 Z M39.9,1.2 H40.8 V1.8 H39.9 Z M41.4,1.2 H41.7 V2.4 H41.4 Z M42,1.2 H42.3 V1.8 H42 Z M42.6,1.2 H42.9 V2.4 H42.6 Z M43.5,1.2 H44.4 V1.8 H43.5 Z M45,1.2 H46.2 V1.8 H45.6 V2.4 H45.3 V1.8 H45 Z M47.1,1.2 H48 V1.8 H47.1 Z M34.2,1.8 H34.5 V2.4 H34.2 Z M35.4,1.8 H35.7 V2.4 H35.4 Z M36.9,1.8 H37.2 V2.4 H36.9 Z M37.8,1.8 H38.1 V2.4 H37.8 Z M38.4,1.8 H39 V2.4 H38.4 Z M39.6,1.8 H39.9 V2.4 H39.6 Z M40.8,1.8 H41.1 V2.4 H40.8 Z M43.2,1.8 H43.5 V2.4 H43.2 Z M44.4,1.8 H44.7 V2.4 H44.4 Z M48,1.8 H48.3 V2.4 H48 Z" fill="#44b9d7" stroke="#44b9d7"/>
+<path d="M32.4,2.4 H32.7 V3.6 H32.4 Z M34.2,2.4 H34.5 V3.6 H34.2 Z M35.4,2.4 H35.7 V3.6 H35.4 Z M36,2.4 H36.3 V3.6 H36 Z M36.9,2.4 H37.2 V3.6 H36.9 Z M37.8,2.4 H38.1 V3.6 H37.8 Z M38.7,2.4 H39 V3.6 H38.7 Z M39.6,2.4 H39.9 V3.6 H39.6 Z M41.4,2.4 H41.7 V3.6 H41.4 Z M42.6,2.4 H42.9 V3.6 H42.6 Z M43.2,2.4 H44.4 V3 H43.5 V3.6 H43.2 Z M45.3,2.4 H45.6 V3.6 H45.3 Z M47.1,2.4 H48.3 V3.6 H48 V3 H47.1 Z M33.6,3 H33.9 V3.6 H33.6 Z M40.8,3 H41.1 V3.6 H40.8 Z M46.2,3 H46.5 V3.6 H46.2 Z M46.8,3 H47.1 V3.6 H46.8 Z" fill="#22adcf" stroke="#22adcf"/>
+<path d="M32.7,3.6 H33.6 V4.2 H32.7 Z M34.5,3.6 H35.4 V4.2 H34.5 Z M36,3.6 H36.3 V4.2 H36 Z M36.9,3.6 H37.2 V4.2 H36.9 Z M37.8,3.6 H38.1 V4.2 H37.8 Z M38.4,3.6 H39.3 V4.2 H38.4 Z M39.9,3.6 H40.8 V4.2 H39.9 Z M41.4,3.6 H41.7 V4.2 H41.4 Z M42.6,3.6 H42.9 V4.2 H42.6 Z M43.5,3.6 H44.7 V4.2 H43.5 Z M45.6,3.6 H46.2 V4.2 H45.6 Z M47.1,3.6 H48.3 V4.2 H47.1 Z" fill="#00a0c8" stroke="#00a0c8"/>
+</g>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="0">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#66c6de">▞▀▖</tspan><tspan>       </tspan><tspan fill="#66c6de">▗</tspan><tspan>    </tspan><tspan fill="#66c6de">▙▗▌</tspan><tspan>   </tspan><tspan fill="#66c6de">▐</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="14.4">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#44b9d7">▌</tspan><tspan>  </tspan><tspan fill="#44b9d7">▞▀▖▛▚▀▖▄</tspan><tspan> </tspan><tspan fill="#44b9d7">▞▀▖▌▘▌▞▀▖▜▀</tspan><tspan> </tspan><tspan fill="#44b9d7">▝▀▖</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="28.8">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#22adcf">▌</tspan><tspan> </tspan><tspan fill="#22adcf">▖▌</tspan><tspan> </tspan><tspan fill="#22adcf">▌▌▐</tspan><tspan> </tspan><tspan fill="#22adcf">▌▐</tspan><tspan> </tspan><tspan fill="#22adcf">▌</tspan><tspan> </tspan><tspan fill="#22adcf">▖▌</tspan><tspan> </tspan><tspan fill="#22adcf">▌▛▀</tspan><tspan> </tspan><tspan fill="#22adcf">▐</tspan><tspan> </tspan><tspan fill="#22adcf">▖▞▀▌</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="43.2">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#00a0c8">▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▝</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▀▘▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▘</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▝▀▘</tspan><tspan> </tspan><tspan fill="#00a0c8">▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▝▀▘</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="72">
 <text xml:space="preserve" y="0.96em"><tspan>                                           </tspan><tspan fill="#6cbfbf">comicmeta </tspan><tspan fill="#6cbfbf">— </tspan><tspan fill="#6cbfbf">review-then-write </tspan><tspan fill="#6cbfbf">ComicVine </tspan><tspan fill="#6cbfbf">metadata</tspan></text>
@@ -387,18 +407,18 @@
 </style>
 </svg>
 </g>
-<g style="opacity:0;animation:f3 5.524376s steps(1,end) infinite">
+<g class="frame" style="animation:f3 5.524376s steps(1,end) infinite">
 <svg height="725.6" width="1055.2" xmlns="http://www.w3.org/2000/svg">
 <g transform="translate(32,16)">
-<filter filterUnits="userSpaceOnUse" height="733.6" id="shadow" width="1063.2" x="-32" y="-24">
+<filter filterUnits="userSpaceOnUse" height="733.6" id="f3-shadow" width="1063.2" x="-32" y="-24">
 <feGaussianBlur stdDeviation="12"/>
 </filter>
-<rect fill="#000000c0" filter="url(#shadow)" height="661.6" rx="10" ry="10" width="991.2" x="4" y="12"/>
+<rect fill="#000000c0" filter="url(#f3-shadow)" height="661.6" rx="10" ry="10" width="991.2" x="4" y="12"/>
 <rect fill="#141b1e" height="661.6" rx="10" ry="10" width="991.2"/>
-<clipPath id="header">
+<clipPath id="f3-header">
 <rect height="28" width="991.2"/>
 </clipPath>
-<rect clip-path="url(#header)" fill="#eef0f1" height="56" rx="10" ry="10" width="991.2"/>
+<rect clip-path="url(#f3-header)" fill="#eef0f1" height="56" rx="10" ry="10" width="991.2"/>
 <line stroke="#80808080" stroke-width="0.5" x1="0" x2="991.2" y1="28" y2="28"/><text dominant-baseline="central" fill="#474747" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" x="495.6" y="14">comicmeta</text>
 <g>
 <circle cx="14" cy="14" fill="#ff5f56" r="6" stroke="#d85a51" stroke-width="0.5"/>
@@ -410,18 +430,24 @@
 <g>
 <svg height="619.2" viewBox="0 0 81 51.6" width="972">
 <g stroke-width="0.025"/>
+<g stroke-width="0.025">
+<path d="M32.7,0 H33.6 V0.6 H32.7 Z M41.4,0 H41.7 V0.6 H42 V1.2 H41.4 Z M42.3,0.6 H42.6 V0 H42.9 V1.2 H42.3 Z M45.3,0 H45.6 V1.2 H45.3 Z M32.4,0.6 H32.7 V1.2 H32.4 Z M33.6,0.6 H33.9 V1.2 H33.6 Z M38.7,0.6 H39 V1.2 H38.7 Z" fill="#66c6de" stroke="#66c6de"/>
+<path d="M32.4,1.2 H32.7 V2.4 H32.4 Z M34.5,1.2 H35.4 V1.8 H34.5 Z M36,1.2 H36.9 V1.8 H36.3 V2.4 H36 Z M37.2,1.2 H37.8 V1.8 H37.2 Z M39.9,1.2 H40.8 V1.8 H39.9 Z M41.4,1.2 H41.7 V2.4 H41.4 Z M42,1.2 H42.3 V1.8 H42 Z M42.6,1.2 H42.9 V2.4 H42.6 Z M43.5,1.2 H44.4 V1.8 H43.5 Z M45,1.2 H46.2 V1.8 H45.6 V2.4 H45.3 V1.8 H45 Z M47.1,1.2 H48 V1.8 H47.1 Z M34.2,1.8 H34.5 V2.4 H34.2 Z M35.4,1.8 H35.7 V2.4 H35.4 Z M36.9,1.8 H37.2 V2.4 H36.9 Z M37.8,1.8 H38.1 V2.4 H37.8 Z M38.4,1.8 H39 V2.4 H38.4 Z M39.6,1.8 H39.9 V2.4 H39.6 Z M40.8,1.8 H41.1 V2.4 H40.8 Z M43.2,1.8 H43.5 V2.4 H43.2 Z M44.4,1.8 H44.7 V2.4 H44.4 Z M48,1.8 H48.3 V2.4 H48 Z" fill="#44b9d7" stroke="#44b9d7"/>
+<path d="M32.4,2.4 H32.7 V3.6 H32.4 Z M34.2,2.4 H34.5 V3.6 H34.2 Z M35.4,2.4 H35.7 V3.6 H35.4 Z M36,2.4 H36.3 V3.6 H36 Z M36.9,2.4 H37.2 V3.6 H36.9 Z M37.8,2.4 H38.1 V3.6 H37.8 Z M38.7,2.4 H39 V3.6 H38.7 Z M39.6,2.4 H39.9 V3.6 H39.6 Z M41.4,2.4 H41.7 V3.6 H41.4 Z M42.6,2.4 H42.9 V3.6 H42.6 Z M43.2,2.4 H44.4 V3 H43.5 V3.6 H43.2 Z M45.3,2.4 H45.6 V3.6 H45.3 Z M47.1,2.4 H48.3 V3.6 H48 V3 H47.1 Z M33.6,3 H33.9 V3.6 H33.6 Z M40.8,3 H41.1 V3.6 H40.8 Z M46.2,3 H46.5 V3.6 H46.2 Z M46.8,3 H47.1 V3.6 H46.8 Z" fill="#22adcf" stroke="#22adcf"/>
+<path d="M32.7,3.6 H33.6 V4.2 H32.7 Z M34.5,3.6 H35.4 V4.2 H34.5 Z M36,3.6 H36.3 V4.2 H36 Z M36.9,3.6 H37.2 V4.2 H36.9 Z M37.8,3.6 H38.1 V4.2 H37.8 Z M38.4,3.6 H39.3 V4.2 H38.4 Z M39.9,3.6 H40.8 V4.2 H39.9 Z M41.4,3.6 H41.7 V4.2 H41.4 Z M42.6,3.6 H42.9 V4.2 H42.6 Z M43.5,3.6 H44.7 V4.2 H43.5 Z M45.6,3.6 H46.2 V4.2 H45.6 Z M47.1,3.6 H48.3 V4.2 H47.1 Z" fill="#00a0c8" stroke="#00a0c8"/>
+</g>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="0">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#66c6de">▞▀▖</tspan><tspan>       </tspan><tspan fill="#66c6de">▗</tspan><tspan>    </tspan><tspan fill="#66c6de">▙▗▌</tspan><tspan>   </tspan><tspan fill="#66c6de">▐</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="14.4">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#44b9d7">▌</tspan><tspan>  </tspan><tspan fill="#44b9d7">▞▀▖▛▚▀▖▄</tspan><tspan> </tspan><tspan fill="#44b9d7">▞▀▖▌▘▌▞▀▖▜▀</tspan><tspan> </tspan><tspan fill="#44b9d7">▝▀▖</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="28.8">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#22adcf">▌</tspan><tspan> </tspan><tspan fill="#22adcf">▖▌</tspan><tspan> </tspan><tspan fill="#22adcf">▌▌▐</tspan><tspan> </tspan><tspan fill="#22adcf">▌▐</tspan><tspan> </tspan><tspan fill="#22adcf">▌</tspan><tspan> </tspan><tspan fill="#22adcf">▖▌</tspan><tspan> </tspan><tspan fill="#22adcf">▌▛▀</tspan><tspan> </tspan><tspan fill="#22adcf">▐</tspan><tspan> </tspan><tspan fill="#22adcf">▖▞▀▌</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="43.2">
-<text xml:space="preserve" y="0.96em"><tspan>                                                      </tspan><tspan fill="#00a0c8">▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▝</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▀▘▝▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▘</tspan><tspan> </tspan><tspan fill="#00a0c8">▘▝▀▘</tspan><tspan> </tspan><tspan fill="#00a0c8">▀</tspan><tspan> </tspan><tspan fill="#00a0c8">▝▀▘</tspan></text>
+<text xml:space="preserve" y="0.96em"></text>
 </svg>
 <svg height="14.4" overflow="hidden" width="972" y="72">
 <text xml:space="preserve" y="0.96em"><tspan>                                           </tspan><tspan fill="#6cbfbf">comicmeta </tspan><tspan fill="#6cbfbf">— </tspan><tspan fill="#6cbfbf">review-then-write </tspan><tspan fill="#6cbfbf">ComicVine </tspan><tspan fill="#6cbfbf">metadata</tspan></text>
